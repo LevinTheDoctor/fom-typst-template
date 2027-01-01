@@ -8,7 +8,7 @@
 // vollständiges Beispiel im Branch `example-seminararbeit`.
 
 #import "template/fom.typ": *
-#import "@preview/wordometer:0.1.5": total-words, word-count
+#import "@preview/wordometer:0.1.6": total-words, word-count
 
 #show: fom-arbeit.with(
   // --- Titelblatt (Leitfaden 2.1) --------------------------------------------
